@@ -7,4 +7,4 @@ Por favor siga os passos para uso do módulo
 > 1. [Facebook](Facebook)
 > 1. [Google](Google)
 > 1. [Windows Live](Windows-Live)
-2. Suporte
+3. Suporte
