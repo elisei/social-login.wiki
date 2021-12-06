@@ -8,7 +8,7 @@ Antes de prosseguir com sua instalação recomendamos a verificação da [compat
 <p>
 
 ``` sh
-composer require o2ti/social-login:100.1.*
+composer require o2ti/social-login:101.1.*
 ```
 
 </p>
@@ -18,7 +18,7 @@ composer require o2ti/social-login:100.1.*
 <p>
 
 ``` sh
-composer require o2ti/social-login:100.0.*
+composer require o2ti/social-login:101.0.*
 ```
 
 </p>
@@ -88,8 +88,8 @@ bin/magento setup:static:deploy
 
 ## Compatibilidades
 
-### Magento 2.4.x - Tag's  100.1.*
+### Magento 2.4.x - Tag's  101.1.*
 Módulo testado nas versões 2.4.0 até 2.4.3-p1
 
-### Magento 2.3.x - Tag's  100.0.*
+### Magento 2.3.x - Tag's  101.0.*
 Módulo testado nas versões 2.3.0 até 2.3.7-p2
